@@ -1,0 +1,15 @@
+# docker-compose.yml (partial)
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: sbrs
+      POSTGRES_USER: sbrs_user
+      POSTGRES_PASSWORD: sbrs_pass
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
